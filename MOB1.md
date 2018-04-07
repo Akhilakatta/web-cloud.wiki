@@ -16,5 +16,5 @@ FAcebook LOkgin
 --
 Home page
 --
-[[https://github.com/Akhilakatta/web-cloud/blob/master/MOB1/Documentation/4.PNG]]
+[[https://github.com/Akhilakatta/web-cloud/blob/master/MOB1/Documentation/4.png]]
 --
